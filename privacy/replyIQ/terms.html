@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!--
+  ReplyIQ Terms of Service.
+  This page is self-contained and may be hosted at the URL supplied in the Google
+  Play Console (including as the privacy policy URL if the developer publishes both
+  policies at one address). Developer / author: Balliram.
+  Contact: amarj234@gmail.com. Publish this file at a public HTTPS URL before
+  submitting the app.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — ReplyIQ</title>
+<style>
+  :root { --ink:#1a1f2b; --muted:#5b6472; --line:#dfe4ea; --accent:#2f5fe0; --bg:#f6f8fb; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         font-size:16px; line-height:1.7; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 18px 64px; }
+  header { background:linear-gradient(135deg,#203a78,#2f5fe0); color:#fff; border-radius:14px;
+           padding:28px 26px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:1.9rem; line-height:1.25; }
+  header p { margin:2px 0; opacity:.95; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+          padding:26px; box-shadow:0 2px 10px rgba(20,30,60,.06); }
+  .notice { background:#fff8e6; border:1px solid #f3d98a; border-radius:10px;
+            padding:14px 16px; margin:0 0 22px; }
+  .affiliation { background:#eef3ff; border-left:4px solid var(--accent); border-radius:8px;
+                 padding:14px 16px; margin:0 0 26px; }
+  h2 { font-size:1.3rem; margin:32px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h2:first-of-type { margin-top:8px; }
+  h3 { font-size:1.06rem; margin:22px 0 8px; color:#233457; }
+  p { margin:10px 0; }
+  ul, ol { margin:10px 0 14px; padding-left:22px; }
+  li { margin:6px 0; }
+  code { background:#eef1f6; border-radius:4px; padding:1px 5px; font-size:.92em; }
+  strong { color:#12203c; }
+  .dates { font-size:.94rem; color:var(--muted); }
+  footer { margin-top:30px; font-size:.88rem; color:var(--muted); text-align:center; }
+  @media (max-width:600px) {
+    .wrap { padding:14px 12px 40px; }
+    header { padding:22px 18px; }
+    header h1 { font-size:1.55rem; }
+    .card { padding:18px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Terms of Service</h1>
+    <p><strong>ReplyIQ — AI Auto-Reply Assistant</strong></p>
+    <p class="dates">Effective date: November 18, 2026<br>Last updated: November 18, 2026</p>
+  </header>
+
+  <div class="card">
+    <div class="affiliation">
+      <strong>Not affiliated with WhatsApp or Meta.</strong> ReplyIQ is an independent,
+      standalone Android utility. It is <strong>not affiliated with, endorsed by,
+      sponsored by, or connected to</strong> WhatsApp, Meta Platforms, Inc.,
+      WhatsApp Business, Telegram, Instagram, Messenger, or Google. It relies on standard
+      Android platform APIs and does not use any third party's logos or trademarks.
+    </div>
+
+    <h2>1. Acceptance of these terms</h2>
+    <p>By downloading, installing, or using ReplyIQ ("the App"), you agree to these Terms
+    of Service and to the Privacy Policy. If you do not agree, do not use the App. If you
+    use the App on behalf of an organization, you confirm that you are authorized to bind
+    that organization to these terms.</p>
+
+    <h2>2. Eligibility</h2>
+    <p>You must be at least 13 years old (or at least 16 if you are in the European
+    Economic Area, the United Kingdom, or a jurisdiction with a higher minimum age) to
+    use the App. You must be legally capable of entering into a binding contract and must
+    comply with all applicable laws in your jurisdiction. The App is not intended for
+    children.</p>
+
+    <h2>3. License granted</h2>
+    <p>Subject to these terms, the developer grants you a limited, personal,
+    non-exclusive, non-transferable, revocable license to install and use the App on an
+    Android device you own or control, solely for your own personal, lawful,
+    non-commercial purposes. You may not copy, modify, decompile, reverse engineer,
+    distribute, sublicense, or sell the App or any part of it, except to the extent such
+    restrictions are prohibited by law.</p>
+
+    <h2>4. Notification access and how the App works</h2>
+    <ul>
+      <li>The App uses Android's <code>NotificationListenerService</code> to read incoming
+      chat notification text, sender name, and group status <strong>only from messaging
+      apps you explicitly enable</strong>, and only after you grant Notification Access
+      through Android settings following a prominent in-app disclosure.</li>
+      <li>The App sends the incoming message, your persona prompt, the last five messages
+      of local context, and optionally your per-contact private notes and relationship
+      summary directly over HTTPS to the AI provider you configure (Google Gemini, Groq,
+      or OpenRouter).</li>
+      <li>The reply is delivered back using Android's standard direct-reply
+      (<code>RemoteInput</code>) action.</li>
+      <li>You may revoke Notification Access at any time in Android settings; doing so
+      stops the App from reading notifications.</li>
+      <li>The App requires an active trial or subscription to generate replies. It does
+      not work without at least one configured AI provider API key, except for keyword
+      rules and local promo link-request replies that answer without calling a provider.</li>
+      <li>If you enable the optional Promos feature, the App can reply with a campaign
+      message and link you provide when an incoming message matches your keyword or local
+      link-request trigger. Promo replies are never sent proactively or in bulk. Optional
+      AI confirmation is off by default and uses the normal daily AI allowance because it
+      calls a provider.</li>
+      <li>You are responsible for supplying valid API keys and for any costs your
+      provider charges for API usage. The App bundles no developer-owned API key for
+      production use.</li>
+    </ul>
+
+    <h2>5. Acceptable use</h2>
+    <p>You agree that you will not use the App to:</p>
+    <ul>
+      <li>send spam, bulk unsolicited messages, chain messages, or automated marketing;</li>
+      <li>harass, threaten, stalk, defame, or impersonate any person, or pretend to be
+      someone else without their consent;</li>
+      <li>generate or send unlawful, obscene, hateful, discriminatory, infringing, or
+      fraudulent content;</li>
+      <li>violate the terms of service of WhatsApp, Meta, Telegram, Instagram, Messenger,
+      or any other messaging platform, or circumvent their safeguards;</li>
+      <li>impersonate the developer or misrepresent the origin of a message;</li>
+      <li>use Promos to send unsolicited affiliate marketing, spam, or messages that
+      violate a messaging platform's rules; you must disclose affiliate relationships
+      where required and are solely responsible for the links and copy you configure;</li>
+      <li>use the App in emergencies, or for legal, medical, financial, or safety-critical
+      advice or decisions;</li>
+      <li>interfere with the App's security, reverse engineer it for malicious purposes,
+      or use it in a way that damages other users or third parties.</li>
+    </ul>
+    <p>You are solely responsible for the content sent from your device and for reviewing
+    whether a reply is appropriate before and after it is sent. Enabling auto-reply means
+    messages may be sent without your review of each individual reply; you enable this at
+    your own risk.</p>
+
+    <h2>6. Subscriptions, plans, and auto-renewal</h2>
+
+    <h3>6.1 Plans</h3>
+    <p>The App offers a <strong>7-day free trial</strong> with Pro features. After the
+    trial, the App continues on a free tier with a limited daily reply allowance; an
+    auto-renewing subscription is optional. Subscriptions are purchased and managed
+    through Google Play Billing. The products configured in the App are:</p>
+    <ul>
+      <li><code>replyiq_pro_monthly</code> — <strong>Monthly Premium</strong>, a 1-month
+      plan (30 days) priced as shown in the App/Play Store.</li>
+      <li><code>replyiq_pro_yearly</code> — <strong>Yearly Premium</strong>, a 1-year
+      plan (365 days) priced as shown in the App/Play Store.</li>
+    </ul>
+    <p>Prices, currency, and any local taxes are displayed by Google Play before you
+    confirm a purchase and may vary by region. The App fetches these prices from Google
+    Play ProductDetails and does not hardcode them.</p>
+
+    <h3>6.1.1 Free tier and rewarded ads</h3>
+    <p>Accounts without an active trial or subscription receive a limited daily allowance
+    of AI replies, measured by the device's local calendar day. Keyword instant replies
+    and local promo link-request replies do not consume that allowance. If you opt in to
+    AI link-request confirmation, that provider call uses the normal allowance. Free
+    accounts may voluntarily watch up to three rewarded ads per day to add replies to the
+    allowance; a reward is granted only after the ad SDK reports completion. Pro and trial
+    accounts are never shown ads. Ads may be unavailable on some builds or regions; this
+    does not remove the free allowance, keyword replies, or local promo replies.</p>
+
+    <h3>6.2 Payment and renewal</h3>
+    <ul>
+      <li>Payment is charged to your Google Play account at confirmation of purchase.</li>
+      <li>Your subscription renews automatically unless it is canceled at least
+      <strong>24 hours before the end of the current period</strong>.</li>
+      <li>Google Play charges your account for renewal within 24 hours before the end of
+      the current period.</li>
+      <li>You can manage or cancel your subscription in your Google Play account settings
+      (Google Play Store → Payments &amp; subscriptions → Subscriptions).</li>
+      <li>Cancellation stops future renewals but does not refund amounts already paid for
+      the current period. Access continues until the end of the paid period.</li>
+      <li>The App's entitlement evaluation currently uses locally stored subscription
+      state and timestamps together with a network-derived clock offset; Google Play
+      remains the source of truth for billing, but entitlement is not yet validated
+      against a developer backend. This local-only check can be modified on a rooted
+      device and must not be treated as a security guarantee. Restore purchases is
+      available in the App.</li>
+      <li>The 7-day free trial is made available to new users of the App and is tracked on
+      the device. Google Play may also apply its own trial eligibility rules for offers
+      configured in the Play Console; the App does not guarantee that a trial can be used
+      more than once.</li>
+    </ul>
+
+    <h3>6.3 Refunds</h3>
+    <ul>
+      <li>Refunds, billing questions, price changes, and payment disputes are handled by
+      <strong>Google Play</strong> under its policies. The developer does not issue
+      refunds directly.</li>
+      <li>To request a refund, use Google Play's refund request flow or contact Google
+      Play support.</li>
+    </ul>
+
+    <h2>7. AI-generated content and disclaimers</h2>
+    <ul>
+      <li>Replies are <strong>generated by third-party AI models</strong>, not written or
+      reviewed by the developer.</li>
+      <li>AI-generated replies can be inaccurate, inappropriate, offensive, out of
+      context, or simply wrong. They may fail to reflect your intent.</li>
+      <li>The developer does not guarantee that any reply will be correct, suitable,
+      timely, or delivered.</li>
+      <li>The App is provided <strong>"as is"</strong> and <strong>"as available"</strong>,
+      without warranties of any kind, express or implied, including merchantability,
+      fitness for a particular purpose, and non-infringement.</li>
+      <li>The App is <strong>not</strong> an emergency service and must not be used for
+      legal, medical, financial, or safety-critical advice.</li>
+    </ul>
+
+    <h2>8. Third-party services</h2>
+    <p>The App interoperates with messaging apps and AI providers that are operated by
+    third parties. Those services have their own terms and privacy policies. The
+    developer is not responsible for their content, availability, data practices, or for
+    changes to their APIs or notification behavior that may affect the App. See the
+    Privacy Policy for the list of AI providers and links to their privacy policies.</p>
+
+    <h2>9. Limitation of liability</h2>
+    <p>To the maximum extent permitted by law, the developer and its affiliates shall not
+    be liable for any indirect, incidental, special, consequential, exemplary, or punitive
+    damages, or for any loss of profits, data, goodwill, or business opportunity, arising
+    out of or related to your use of the App, including any message sent by the App, any
+    AI-generated content, any failure to deliver a reply, or any third-party service. The
+    developer's total aggregate liability for any claim arising out of or related to the
+    App shall not exceed the amount you paid for the App in the twelve months preceding
+    the claim, or the minimum amount permitted by law, whichever is greater. Some
+    jurisdictions do not allow the exclusion of certain warranties or liabilities, so
+    these limits may not apply to you in full.</p>
+
+    <h2>10. Termination</h2>
+    <ul>
+      <li>You may stop using the App at any time by revoking Notification Access,
+      uninstalling the App, or canceling your subscription.</li>
+      <li>The developer may suspend or terminate access to the App if you violate these
+      terms, misuse the App, or if required by law or by Google Play.</li>
+      <li>On termination, the license in section 3 ends. Sections 5 through 11, and any
+      other provisions that by their nature should survive, will survive termination.</li>
+    </ul>
+
+    <h2>11. Changes to these terms</h2>
+    <p>These terms may be updated from time to time. The "Last updated" date at the top
+    will be revised, and material changes may be communicated through an in-app notice.
+    Continued use of the App after changes take effect constitutes acceptance of the
+    revised terms. If you do not agree to a change, stop using the App.</p>
+
+    <h2>12. Contact</h2>
+    <p>Questions about these terms may be sent to:</p>
+    <p><code>amarj234@gmail.com</code></p>
+
+    <h2>13. Entire agreement</h2>
+    <p>These Terms of Service and the Privacy Policy constitute the entire agreement
+    between you and the developer regarding the App and supersede any prior discussions
+    or understandings about it.</p>
+
+    <h2>14. Governing law</h2>
+    <p>These Terms are governed by the laws of India, without regard to conflict-of-law
+    rules. ReplyIQ is offered worldwide. Nothing in these Terms removes any mandatory
+    consumer protection, warranty, or remedy that you have under the law of your country
+    of residence, and where local law does not allow a jurisdiction clause to be waived
+    you may bring proceedings in the courts of your own country. The developer is
+    Balliram, contactable at <code>amarj234@gmail.com</code>.</p>
+
+    <footer>ReplyIQ — AI Auto-Reply Assistant · Terms of Service · Effective November 18, 2026</footer>
+  </div>
+</div>
+</body>
+</html>

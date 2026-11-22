@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<!--
+  ReplyIQ Privacy Policy.
+  This page is self-contained and is hosted at the URL supplied as the
+  Privacy Policy URL in the Google Play Console listing.
+  Developer / author: Balliram. Contact: amarj234@gmail.com.
+  Publish this file at a public HTTPS URL before submitting the app.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ReplyIQ</title>
+<style>
+  :root { --ink:#1a1f2b; --muted:#5b6472; --line:#dfe4ea; --accent:#2f5fe0; --bg:#f6f8fb; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         font-size:16px; line-height:1.7; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:860px; margin:0 auto; padding:24px 18px 64px; }
+  header { background:linear-gradient(135deg,#203a78,#2f5fe0); color:#fff; border-radius:14px;
+           padding:28px 26px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:1.9rem; line-height:1.25; }
+  header p { margin:2px 0; opacity:.95; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+          padding:26px; box-shadow:0 2px 10px rgba(20,30,60,.05); }
+  .notice { background:#fff8e6; border:1px solid #f3d98a; border-radius:10px;
+            padding:14px 16px; margin:0 0 22px; }
+  .affiliation { background:#eef3ff; border-left:4px solid var(--accent); border-radius:8px;
+                 padding:14px 16px; margin:0 0 26px; }
+  h2 { font-size:1.3rem; margin:32px 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h2:first-of-type { margin-top:8px; }
+  h3 { font-size:1.06rem; margin:22px 0 8px; color:#233457; }
+  p { margin:10px 0; }
+  ul, ol { margin:10px 0 14px; padding-left:22px; }
+  li { margin:6px 0; }
+  a { color:var(--accent); word-break:break-all; }
+  code { background:#eef1f6; border-radius:4px; padding:1px 5px; font-size:.92em; }
+  strong { color:#12203c; }
+  .dates { font-size:.94rem; color:var(--muted); }
+  footer { margin-top:30px; font-size:.88rem; color:var(--muted); text-align:center; }
+  @media (max-width:600px) {
+    .wrap { padding:14px 12px 40px; }
+    header { padding:22px 18px; }
+    header h1 { font-size:1.55rem; }
+    .card { padding:18px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Privacy Policy</h1>
+    <p><strong>ReplyIQ — AI Auto-Reply Assistant</strong></p>
+    <p class="dates">Effective date: November 18, 2026<br>Last updated: November 18, 2026</p>
+  </header>
+
+  <div class="card">
+    <div class="affiliation">
+      <strong>Not affiliated with WhatsApp or Meta.</strong> ReplyIQ is an independent,
+      standalone Android utility. It is <strong>not affiliated with, endorsed by,
+      sponsored by, or connected to</strong> WhatsApp, Meta Platforms, Inc.,
+      WhatsApp Business, Telegram, Instagram, Messenger, or Google. It uses only
+      standard Android platform APIs (NotificationListenerService and RemoteInput).
+      No logos, trademarks, or branding of those companies are used or implied.
+    </div>
+
+    <h2>1. About this policy</h2>
+    <p>ReplyIQ is distributed as a standalone Android application. The developer does
+    <strong>not</strong> operate a backend server that receives, stores, or analyzes your
+    chat notifications. This policy explains:</p>
+    <ul>
+      <li>what information the app reads from your device;</li>
+      <li>what is stored locally on your device;</li>
+      <li>what is sent directly to an AI provider when you ask the app to generate a reply;</li>
+      <li>the choices and controls available to you.</li>
+    </ul>
+    <p>By granting Android Notification Access and using ReplyIQ, you acknowledge that
+    you have read and understood this policy.</p>
+
+    <h2>2. Information the app processes</h2>
+
+    <h3>2.1 Notification content from messaging apps you enable</h3>
+    <p>ReplyIQ reads incoming chat notifications <strong>only</strong> from messaging apps
+    that you explicitly enable in the app's filters, and <strong>only after</strong> you
+    grant the Android "Notification access" permission following a prominent in-app
+    disclosure. For each eligible notification the app processes:</p>
+    <ul>
+      <li>the incoming message text;</li>
+      <li>the sender's display name;</li>
+      <li>whether the conversation is a group conversation;</li>
+      <li>the notification key, package name, and conversation identifier used to route a
+      reply back to the correct conversation.</li>
+    </ul>
+    <p>ReplyIQ does not read messages from apps you have not enabled, and it does not read
+    your full chat history from any app. It only sees what the Android notification itself
+    exposes.</p>
+
+    <h3>2.2 Local conversation context</h3>
+    <p>The app keeps the <strong>last five messages</strong> (your incoming messages and the
+    replies generated for that sender) as local conversation context so that replies can
+    sound coherent. This is stored on your device.</p>
+
+    <h3>2.3 Contact notes and relationship summaries</h3>
+    <p>If you choose to use the Contacts feature, the app stores:</p>
+    <ul>
+      <li><strong>Private notes</strong> you write yourself, such as how you know a person,
+      preferred language or tone, ongoing plans, and topics to avoid;</li>
+      <li>an optional <strong>AI-generated relationship summary</strong> (no longer than four
+      sentences), produced only when you tap "Summarize relationship".</li>
+    </ul>
+    <p>These are appended to the AI prompt <strong>only when replying to that specific
+    person</strong>, and are never applied to other contacts.</p>
+
+    <h3>2.4 Persona, rules, and reply logs</h3>
+    <p>The app stores locally:</p>
+    <ul>
+      <li>your selected persona preset, custom system prompt, and reply delay setting;</li>
+      <li>keyword override rules you create (a keyword, the exact reply to send, and
+      optionally a promo campaign or one-off link);</li>
+      <li>a reply history log containing the incoming message, the generated reply, the
+      provider used, timestamp, response latency, success or error status, and group or
+      conversation metadata, including whether a reply was a promo reply;</li>
+      <li>per-contact reply rules ("Always on", "Never", or "Inherit").</li>
+    </ul>
+
+    <h3>2.5 Settings, credentials, and subscription metadata</h3>
+    <p>The app stores on your device:</p>
+    <ul>
+      <li>API keys you enter for Google Gemini, Groq, or OpenRouter;</li>
+      <li>the trial start time, subscription expiry time, subscribed plan ID, and a cached
+      network-time offset used for trial evaluation;</li>
+      <li>the master auto-reply switch, per-app toggles, contact allow/block lists, and
+      onboarding state.</li>
+    </ul>
+
+    <h3>2.6 App usage logs</h3>
+    <p>"App usage" in ReplyIQ means local feature data such as reply counts, quota
+    counters, rewarded-ad credits, promo-reply counters, provider attribution, timestamps,
+    and error messages shown in the app's history and dashboard. These records are
+    generated and kept on your device. ReplyIQ does not integrate a separate analytics
+    SDK and does not transmit app usage data to the developer. Google AdMob is included
+    only to serve optional rewarded ads to free accounts; its SDK may include Google
+    measurement components under Google's policy, but ad requests never contain
+    notification text, sender names, contact notes, promo links, API keys or replies.</p>
+
+    <h3>2.7 Promotions and affiliate links</h3>
+    <p>If you enable <strong>Promos</strong>, the app stores locally the campaigns you
+    create (name, message, URL, trigger phrases, enabled apps and optional per-app
+    overrides) and local counters for promo replies. Promo replies are sent only in
+    response to an incoming message that matches your keywords or a local link-request
+    phrase. They are never sent as unsolicited or bulk marketing. Only lowercased
+    trigger phrases are mirrored to the native notification listener so these replies
+    stay quota-free; promo URLs and message text are not mirrored, and no promo data is
+    sent to AdMob or any analytics/measurement SDK. Optional AI link-request
+    confirmation is off by
+    default; when enabled, the incoming message is classified by the AI provider you
+    chose and uses the normal daily quota.</p>
+
+    <h3>2.8 What ReplyIQ does not access</h3>
+    <p>ReplyIQ does not request or use your contacts list, precise location, camera,
+    microphone, call history, photos, or the contents of apps other than the messaging
+    apps you enable. The app itself does not send messages or contact data to Google
+    AdMob and does not build advertising profiles from conversations. AdMob's own SDK
+    may process device-level information and identifiers for ad delivery when a
+    rewarded ad is requested; see section 5.4.</p>
+
+    <h2>3. Why the app uses this information (purposes)</h2>
+    <ul>
+      <li>To generate a context-aware reply when an eligible notification arrives.</li>
+      <li>To deliver that reply back into the same conversation using Android's standard
+      direct-reply (RemoteInput) action.</li>
+      <li>To keep a short local conversation memory so replies make sense in context.</li>
+      <li>To personalize replies using your chosen persona and, if you opted in, per-contact
+      notes and summaries.</li>
+      <li>To apply your filters: enabled apps, group exclusion, allow/block lists, and
+      per-contact rules.</li>
+      <li>To answer instantly with a keyword rule without calling an AI provider.</li>
+      <li>To answer with a promo link only when an incoming message matches your
+      promotion triggers, while keeping promo URLs and messages on your device.</li>
+      <li>To display your reply history, statistics, and error diagnostics.</li>
+      <li>To evaluate the 7-day trial and active subscription status locally.</li>
+      <li>To enforce the local daily reply allowance and credit completed rewarded ads.</li>
+      <li>To test an API key you enter (the test sends a tiny "Ping" prompt to the selected
+      provider).</li>
+    </ul>
+
+    <h2>4. Legal bases for processing</h2>
+    <p>Where data protection laws such as the GDPR apply, ReplyIQ relies on the following
+    legal bases:</p>
+    <ul>
+      <li><strong>Consent</strong> — for granting Notification Access and for transmitting
+      notification text, local context, and contact notes to the AI provider you choose.
+      You may withdraw this consent at any time by revoking notification access or
+      removing your API keys.</li>
+      <li><strong>Contract</strong> — to provide the features you requested, including
+      managing your trial and subscription entitlements through Google Play.</li>
+      <li><strong>Legitimate interests</strong> — to keep the app functioning, maintain
+      local settings and history, and protect against misuse or errors, where those
+      interests are not overridden by your rights.</li>
+      <li><strong>Legal obligation</strong> — to comply with applicable law, if required.</li>
+    </ul>
+
+    <h2>5. Sharing and third-party recipients</h2>
+
+    <h3>5.1 No developer backend</h3>
+    <p>There is no developer-operated server that receives your notification content. The
+    developer does not receive, access, or store copies of your messages, contact notes,
+    or generated replies.</p>
+
+    <h3>5.2 AI providers used during the trial and after</h3>
+    <p>You may enter your own AI provider keys in <strong>AI &amp; API</strong>. If you do
+    not, ReplyIQ uses provider keys bundled with the app. During the 7-day trial this
+    happens with the trial's Pro-level allowance. After the trial, the same fallback
+    keys still work within the free daily allowance or any rewarded-credit balance; once
+    those are exhausted the app asks you to watch a rewarded ad or subscribe. Keyword
+    instant replies always work without a provider call.</p>
+    <p>To generate a reply, the app sends the incoming message text, the system prompt
+    (persona), the last five messages of local context, and — if you have written them —
+    the private notes or relationship summary for that specific person <strong>directly
+    from your device over HTTPS</strong> to the active provider. There is no ReplyIQ
+    server in the request path, and the developer does not receive copies of the
+    content. If no provider key is available for a step, no AI call is made at that
+    step.</p>
+    <p>The app tries providers in this order and stops at the first successful response:</p>
+    <ol>
+      <li><strong>Google Gemini</strong> — endpoint
+      <code>generativelanguage.googleapis.com</code>, primary model
+      <code>gemini-3.5-flash-lite</code> with a small list of alternate Gemini model IDs
+      tried if a model is retired or unavailable. Privacy policy:
+      <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+      <li><strong>Groq</strong> — endpoint
+      <code>api.groq.com/openai/v1/chat/completions</code>, model
+      <code>qwen/qwen3.8-27b</code>. Privacy policy:
+      <a href="https://groq.com/privacy-policy/">https://groq.com/privacy-policy/</a></li>
+      <li><strong>OpenRouter</strong> — endpoint
+      <code>openrouter.ai/api/v1/chat/completions</code>, model
+      <code>nvidia/nemotron-3-ultra-550b-a55b:free</code>. Privacy policy:
+      <a href="https://openrouter.ai/privacy">https://openrouter.ai/privacy</a></li>
+    </ol>
+    <p>Because the app advances to the next provider after failures, rate limits, quota
+    errors, timeouts, or network errors, your message may be transmitted to more than one
+    provider for a single reply. Each provider processes the content under its own terms
+    and privacy policy, and may process it in other countries. ReplyIQ does not control
+    how long a provider retains content or whether a provider uses inputs for model
+    training; review the linked policies and the underlying model provider's data practices
+    before use. OpenRouter's own policy states that OpenRouter does not use inputs or
+    outputs for model training, but underlying model providers may have different
+    practices.</p>
+
+    <h3>5.3 Google Play</h3>
+    <p>Google Play processes your purchase, subscription, and account information to
+    handle billing, renewals, cancellations, and refunds. That processing is governed by
+    Google's privacy policy:
+    <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+
+    <h3>5.4 Google AdMob (rewarded ads only)</h3>
+    <p>Free accounts may voluntarily watch a rewarded ad to add replies to the local
+    daily allowance. AdMob is the only advertising SDK in ReplyIQ. A request contains
+    only a standard ad request; it never contains notification text, sender names,
+    conversation context, contact notes, relationship summaries, keyword rules, promo
+    URLs or messages, reply history, or API keys. There are no banners or interstitials, and Pro/trial accounts
+    are never shown ads. Google may process device identifiers, IP address and ad
+    interaction data under its own privacy policy:
+    <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.
+    Ads may be unavailable when production IDs are not configured or no ad is filled;
+    the app continues to work with keyword instant replies, local promo replies and the
+    free allowance.</p>
+
+    <h3>5.5 No other disclosure</h3>
+    <p>ReplyIQ does not sell your data, does not share it with data brokers, and does not
+    disclose notification content to advertisers. ReplyIQ integrates no separate
+    analytics SDK; AdMob's own SDK may process device-level information for ad
+    delivery and measurement under Google's policy.</p>
+
+    <h2>6. International transfers</h2>
+    <p>Data is transmitted directly from your device to the AI provider endpoints listed
+    above over HTTPS. Those providers may process data in countries other than the one you
+    live in, including the United States. Where safeguards such as standard contractual
+    clauses or adequacy decisions apply, they are governed by the relevant provider's
+    terms.</p>
+
+    <h2>7. Retention and deletion</h2>
+    <ul>
+      <li><strong>On your device:</strong> chats, conversation context, keyword rules,
+      contact notes, and reply logs remain on your device until you delete them in the
+      app, clear the app's data, or uninstall the app.</li>
+      <li><strong>AI providers:</strong> retention is governed by each provider's own
+      policy; ReplyIQ has no ability to delete provider-side copies.</li>
+      <li><strong>No user accounts:</strong> ReplyIQ does not create user accounts,
+      profiles, or sign-in records. There is no account to delete, no account-based data
+      on developer systems, and no account-deletion web resource is required.</li>
+      <li><strong>Developer:</strong> the developer holds no copy of your notification
+      content, so there is nothing on developer systems to retain or delete.</li>
+      <li><strong>Backups:</strong> the Android manifest sets
+      <code>allowBackup="false"</code>, so app data is not included in Android cloud
+      backup/restore.</li>
+    </ul>
+    <p>You can delete reply history and contact notes and summaries inside the app.
+    Uninstalling ReplyIQ removes all locally stored app data.</p>
+
+    <h2>8. Your rights and choices</h2>
+    <p>You are in control:</p>
+    <ul>
+      <li><strong>Revoke access:</strong> turn off ReplyIQ in Android Settings →
+      Notifications → Notification access (path varies by device). The app will no longer
+      receive notifications.</li>
+      <li><strong>Stop replying:</strong> switch off the master Auto-reply toggle,
+      disable individual apps, exclude groups, or configure allow/block lists.</li>
+      <li><strong>Per-contact control:</strong> set a contact to "Never" to exclude them,
+      or "Always on" / "Inherit" as you prefer.</li>
+      <li><strong>Delete data:</strong> clear reply history, and remove saved notes and
+      relationship summaries from each contact in the app; remove API keys from the
+      AI &amp; API screen.</li>
+      <li><strong>Uninstall:</strong> removing the app deletes all local data.</li>
+      <li><strong>Legal rights:</strong> depending on where you live, you may have the
+      right to access, correct, delete, port, restrict, or object to processing, and to
+      withdraw consent or lodge a complaint with a supervisory authority. Because the
+      developer has no copy of your data, most of these can be exercised directly using
+      the in-app controls above. For anything else, contact the address in section 12.</li>
+    </ul>
+
+    <h2>9. Security</h2>
+    <ul>
+      <li>Data in transit to AI providers and to the network-time check is sent over
+      HTTPS/TLS.</li>
+      <li>API keys and entitlement timestamps are stored with
+      <code>flutter_secure_storage</code>, which uses encrypted shared preferences on
+      Android.</li>
+      <li>Android backups for the app are disabled (<code>allowBackup="false"</code>).</li>
+      <li><strong>Important honesty note:</strong> the local Hive stores
+      (<code>chat_logs</code>, <code>conversation_contexts</code>,
+      <code>keyword_rules</code>, <code>contact_profiles</code>,
+      <code>usage_counters</code>, and <code>promos</code>) are
+      <strong>not encrypted at rest</strong>. If your device is rooted, unlocked with a
+      known passcode, or its app data is extracted by other means, these records could be
+      read. Do not write highly sensitive information into private notes, keyword rules,
+      or promo campaigns.</li>
+      <li>No method of storage or transmission is completely secure. Keep your device
+      locked and updated.</li>
+    </ul>
+
+    <h2>10. Children's privacy</h2>
+    <p>ReplyIQ is not directed to children. Do not use the app if you are under 13 years
+    old, or under 16 if you are in the European Economic Area, the United Kingdom, or
+    another jurisdiction that requires a higher minimum age. The developer does not
+    knowingly collect personal information from children. If you believe a child has
+    provided information through the app, contact the address in section 12.</p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>This policy may be updated from time to time. The "Last updated" date at the top
+    will be changed, and material changes will be communicated through an in-app notice
+    or in the release notes. Continued use of ReplyIQ after a change means you accept the
+    revised policy.</p>
+
+    <h2>12. Contact</h2>
+    <p>For questions about this policy or privacy practices, contact:</p>
+    <p><code>amarj234@gmail.com</code></p>
+    <p>ReplyIQ is developed by Balliram.</p>
+
+    <footer>ReplyIQ — AI Auto-Reply Assistant · Privacy Policy · Effective November 18, 2026</footer>
+  </div>
+</div>
+</body>
+</html>
